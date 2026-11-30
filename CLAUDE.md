@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-AWS SAM application — a Node.js 22 Lambda that runs daily, reads 30 days of CloudFront `.gz` logs from S3, and writes `visitors.json` + `pages.json` to a static website S3 bucket. EventBridge triggers it at 06:00 UTC.
+AWS SAM application — a Node.js 24 Lambda that runs daily, reads 30 days of CloudFront `.gz` logs from S3, and writes `visitors.json` + `pages.json` to a static website S3 bucket. EventBridge triggers it at 06:00 UTC.
 
 ## Commands
 
@@ -42,7 +42,7 @@ aws lambda invoke \
 
 ## Runtime
 
-- Node.js 22, 512 MB, 600s timeout
+- Node.js 24, 512 MB, 600s timeout
 - AWS SDK v3 provided by Lambda runtime (no production dependencies)
 
 ### Data flow

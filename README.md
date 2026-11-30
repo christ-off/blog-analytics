@@ -9,7 +9,7 @@ Outputs JSON files to your static site S3 bucket, rendered by Chart.js on your a
 
 ```
 EventBridge (daily 06:00 UTC)
-  └─ Lambda (Node.js 22)
+  └─ Lambda (Node.js 24)
        ├─ Reads last 30 days of CloudFront .gz logs from S3
        ├─ Filters bots, probes, assets
        ├─ Writes visitors.json + pages.json to website S3
