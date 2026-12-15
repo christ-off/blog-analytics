@@ -1,2 +1,4 @@
 /etc/sbx_*.sh
 /.idea/
+/.aws-sam/
+/node_modules/
