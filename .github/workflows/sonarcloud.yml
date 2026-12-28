@@ -25,7 +25,7 @@ jobs:
 
       - run: npm test
 
-      - uses: SonarSource/sonarqube-scan-action@v8.5.1
+      - uses: SonarSource/sonarqube-scan-action@v9.0.0
         if: github.actor != 'dependabot[bot]'
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
