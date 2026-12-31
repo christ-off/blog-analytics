@@ -5,8 +5,8 @@
     "test:ci": "vitest run --coverage --coverage.reporter=lcov"
   },
   "devDependencies": {
-    "@aws-sdk/client-cloudfront": "^3.1198.0",
-    "@aws-sdk/client-s3": "^3.1198.0",
+    "@aws-sdk/client-cloudfront": "^3.1200.0",
+    "@aws-sdk/client-s3": "^3.1200.0",
     "@vitest/coverage-v8": "^5.1.0",
     "vitest": "^5.1.0"
   }
